@@ -1,0 +1,2077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WIO SHIPPING SERVICE LIMITED | Whole-In-One-Stop Marine Solutions · Hong Kong</title>
+  <meta name="description" content="WIO Shipping Service Limited (全益船務服務有限公司) — Registered Hong Kong Ship Agency, Bunker & Condition Survey, Bunkering Coordination, Stores & Spares, Fresh Water, Crew Change & Marine Consultancy. 24/7 Operations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy-950: #051630;
+      --navy-900: #072146;
+      --navy-800: #0B3675;
+      --royal-700: #0D47A1;
+      --wave-500: #0284C7;
+      --wave-400: #38BDF8;
+      --gold-500: #D97706;
+      --gold-400: #F59E0B;
+      --bg-white: #FFFFFF;
+      --bg-soft: #F6F9FC;
+      --bg-tint: #EEF4FA;
+      --text-main: #0F172A;
+      --text-body: #334155;
+      --text-muted: #64748B;
+      --border: #E2E8F0;
+      --shadow-sm: 0 2px 8px rgba(7, 33, 70, 0.06);
+      --shadow-md: 0 10px 28px rgba(7, 33, 70, 0.09);
+      --shadow-lg: 0 20px 50px rgba(7, 33, 70, 0.14);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "PingFang HK", "PingFang SC", "Microsoft YaHei", "Noto Sans TC", sans-serif;
+      color: var(--text-main);
+      background: var(--bg-white);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: "Plus Jakarta Sans", "Inter", "PingFang HK", "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Utility Strip */
+    .utility-bar {
+      background: var(--navy-950);
+      color: #CBD5E1;
+      font-size: 12.5px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .utility-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 8px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .utility-left, .utility-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .utility-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.15s;
+    }
+    .utility-item:hover { color: #FFFFFF; }
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #22C55E;
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25);
+    }
+
+    /* Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 12px rgba(7, 33, 70, 0.04);
+    }
+    .nav-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .brand-logo img {
+      height: 44px;
+      width: auto;
+      object-fit: contain;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-body);
+    }
+    .nav-links a {
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: var(--navy-800); }
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 0;
+      height: 2px;
+      background: var(--wave-500);
+      transition: width 0.2s ease;
+    }
+    .nav-links a:hover::after { width: 100%; }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .lang-btn.active {
+      background: var(--navy-900);
+      color: #FFFFFF;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 11px 22px;
+      border-radius: 9px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--navy-800), var(--royal-700));
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(11, 54, 117, 0.26);
+    }
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(11, 54, 117, 0.34);
+    }
+    .btn-accent {
+      background: linear-gradient(135deg, var(--wave-500), #0369A1);
+      color: #FFFFFF;
+      box-shadow: 0 6px 18px rgba(2, 132, 199, 0.32);
+    }
+    .btn-accent:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.06);
+    }
+    .btn-ghost-light {
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(6px);
+    }
+    .btn-ghost-light:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+    .btn-whatsapp {
+      background: #16A34A;
+      color: #FFFFFF;
+    }
+    .btn-whatsapp:hover { background: #15803D; }
+
+    .mobile-menu-btn {
+      display: none;
+      border: 1px solid var(--border);
+      background: #fff;
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      background-color: var(--navy-950);
+      background-image:
+        linear-gradient(100deg, rgba(5, 22, 48, 0.92) 0%, rgba(7, 33, 70, 0.78) 52%, rgba(7, 33, 70, 0.48) 100%),
+        url('./assets/hero-hk-anchorage.jpg');
+      background-size: cover;
+      background-position: center;
+      color: #FFFFFF;
+      padding: 84px 0 96px;
+    }
+    .hero-content {
+      max-width: 720px;
+    }
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(56, 189, 248, 0.15);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #E0F2FE;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: clamp(32px, 4.6vw, 52px);
+      font-weight: 800;
+      line-height: 1.14;
+      margin-bottom: 18px;
+      color: #FFFFFF;
+    }
+    .hero h1 .highlight {
+      color: var(--wave-400);
+    }
+    .hero-desc {
+      font-size: 17px;
+      color: #DCE8F6;
+      max-width: 620px;
+      margin-bottom: 30px;
+      line-height: 1.7;
+    }
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 42px;
+    }
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .hero-pill {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #E2E8F0;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 6px;
+    }
+
+    /* Floating KPI Bar */
+    .metrics-strip {
+      margin-top: -48px;
+      position: relative;
+      z-index: 10;
+    }
+    .metrics-grid {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      overflow: hidden;
+    }
+    .metric-cell {
+      padding: 24px 26px;
+      border-right: 1px solid var(--border);
+    }
+    .metric-cell:last-child { border-right: none; }
+    .metric-num {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--navy-900);
+      margin-bottom: 4px;
+    }
+    .metric-num span { color: var(--wave-500); }
+    .metric-label {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Section Header */
+    section.band {
+      padding: 86px 0;
+    }
+    section.band-soft {
+      background: var(--bg-soft);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    section.band-navy {
+      background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-900) 60%, var(--navy-800) 100%);
+      color: #FFFFFF;
+    }
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-bottom: 44px;
+    }
+    .sec-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--wave-500);
+      margin-bottom: 10px;
+    }
+    .sec-num {
+      background: var(--bg-tint);
+      color: var(--navy-800);
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .band-navy .sec-num {
+      background: rgba(56, 189, 248, 0.18);
+      color: var(--wave-400);
+    }
+    .sec-title {
+      font-size: clamp(26px, 3vw, 36px);
+      font-weight: 800;
+      color: var(--navy-900);
+    }
+    .band-navy .sec-title { color: #FFFFFF; }
+    .sec-subtitle {
+      max-width: 520px;
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+    .band-navy .sec-subtitle { color: #CBD5E1; }
+
+    /* Services — Featured 2 Flagships + 5 Core Cards */
+    .flagship-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+    .flagship-card {
+      background: #FFFFFF;
+      border: 1.5px solid #CBD5E1;
+      border-top: 4px solid var(--navy-800);
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .flagship-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-lg);
+    }
+    .flagship-card.survey-accent {
+      border-top-color: var(--wave-500);
+    }
+    .card-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .core-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--bg-tint);
+      color: var(--navy-800);
+    }
+    .survey-accent .core-tag {
+      background: #E0F2FE;
+      color: #0369A1;
+    }
+    .card-index {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+    .flagship-card h3 {
+      font-size: 22px;
+      color: var(--navy-900);
+      margin-bottom: 10px;
+    }
+    .flagship-card p {
+      font-size: 14.5px;
+      color: var(--text-body);
+      margin-bottom: 14px;
+    }
+    .bullet-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px 14px;
+      font-size: 13.5px;
+      color: var(--text-body);
+    }
+    .bullet-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+    }
+    .bullet-list li::before {
+      content: "✓";
+      color: var(--wave-500);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+    .service-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .service-card:hover {
+      border-color: var(--wave-500);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+    .service-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--bg-tint);
+      color: var(--navy-800);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+    }
+    .service-card h4 {
+      font-size: 16px;
+      color: var(--navy-900);
+    }
+    .service-card p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Why WIO — 5 Pillars (Cost, Efficiency, Service, Professionalism, Trust) */
+    .pillars-layout {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: stretch;
+    }
+    .pillars-list {
+      display: grid;
+      gap: 14px;
+    }
+    .pillar-item {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy-800);
+      border-radius: 12px;
+      padding: 18px 22px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .pillar-item:hover {
+      border-left-color: var(--wave-500);
+      transform: translateX(4px);
+    }
+    .pillar-badge {
+      min-width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--navy-900);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .pillar-item h4 {
+      font-size: 16.5px;
+      color: var(--navy-900);
+      margin-bottom: 4px;
+    }
+    .pillar-item p {
+      font-size: 13.8px;
+      color: var(--text-body);
+    }
+
+    .visual-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .photo-card {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      flex: 1;
+      min-height: 230px;
+      background: var(--navy-900);
+    }
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .photo-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 18px 20px;
+      background: linear-gradient(transparent, rgba(5, 22, 48, 0.88));
+      color: #FFFFFF;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    /* Workflow Steps */
+    .workflow-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .step-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius);
+      padding: 26px 22px;
+      backdrop-filter: blur(6px);
+    }
+    .step-num {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--wave-400);
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+    .step-card h4 {
+      font-size: 17px;
+      color: #FFFFFF;
+      margin-bottom: 8px;
+    }
+    .step-card p {
+      font-size: 13.8px;
+      color: #CBD5E1;
+      line-height: 1.6;
+    }
+
+    /* HK Port & Anchorage Guide */
+    .port-table-wrap {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+    .port-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    .port-table th {
+      background: var(--navy-900);
+      color: #FFFFFF;
+      text-align: left;
+      padding: 14px 18px;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.03em;
+    }
+    .port-table td {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-body);
+    }
+    .port-table tr:last-child td { border-bottom: none; }
+    .port-table tr:hover td { background: var(--bg-soft); }
+    .code-badge {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--bg-tint);
+      color: var(--navy-800);
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .port-notes {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .port-note-box {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .port-note-box strong {
+      display: block;
+      color: var(--navy-900);
+      font-size: 14.5px;
+      margin-bottom: 6px;
+    }
+    .port-note-box span {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    /* About Section */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .about-visual {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+    .about-visual img {
+      width: 100%;
+      height: 390px;
+      object-fit: cover;
+    }
+    .about-floating-card {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      right: 20px;
+      background: rgba(7, 33, 70, 0.92);
+      color: #FFFFFF;
+      padding: 16px 20px;
+      border-radius: 10px;
+      backdrop-filter: blur(8px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .about-text p {
+      font-size: 15px;
+      color: var(--text-body);
+      margin-bottom: 16px;
+    }
+    .slogan-quote {
+      border-left: 4px solid var(--wave-500);
+      background: var(--bg-tint);
+      padding: 14px 18px;
+      border-radius: 0 10px 10px 0;
+      margin: 22px 0;
+      font-weight: 700;
+      color: var(--navy-900);
+      font-size: 16px;
+    }
+
+    /* Contact & PDA Inquiry */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 32px;
+      align-items: start;
+    }
+    .contact-card {
+      background: linear-gradient(155deg, var(--navy-900) 0%, var(--navy-800) 100%);
+      color: #FFFFFF;
+      border-radius: var(--radius);
+      padding: 34px 30px;
+      box-shadow: var(--shadow-lg);
+    }
+    .contact-card h3 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+    .contact-card .lead {
+      font-size: 14.5px;
+      color: #CBD5E1;
+      margin-bottom: 26px;
+    }
+    .contact-list {
+      display: grid;
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+    .contact-row {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .contact-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 17px;
+      flex-shrink: 0;
+    }
+    .contact-row small {
+      display: block;
+      font-size: 12px;
+      color: #94A3B8;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .contact-row strong, .contact-row a {
+      font-size: 15px;
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+    .contact-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .form-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 34px 32px;
+      box-shadow: var(--shadow-md);
+    }
+    .form-card h3 {
+      font-size: 22px;
+      color: var(--navy-900);
+      margin-bottom: 6px;
+    }
+    .form-card .form-sub {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 22px;
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .form-group.full { grid-column: 1 / -1; }
+    .form-group label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+    .form-group input, .form-group select, .form-group textarea {
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 14px;
+      font-family: inherit;
+      color: var(--text-main);
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      border-color: var(--wave-500);
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.14);
+    }
+    .checkbox-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .chk-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      border-radius: 8px;
+      padding: 6px 11px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-body);
+      cursor: pointer;
+    }
+    .chk-chip input { accent-color: var(--navy-800); }
+
+    /* Footer */
+    footer {
+      background: var(--navy-950);
+      color: #94A3B8;
+      padding: 54px 0 28px;
+      border-top: 3px solid var(--wave-500);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 36px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .footer-logo-box {
+      display: inline-block;
+      background: #FFFFFF;
+      padding: 8px 14px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+    }
+    .footer-logo-box img { height: 34px; width: auto; }
+    .footer-col h5 {
+      color: #FFFFFF;
+      font-size: 14px;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .footer-col ul {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      font-size: 13.5px;
+    }
+    .footer-col a:hover { color: #FFFFFF; }
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12.5px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 999;
+      background: var(--navy-900);
+      color: #FFFFFF;
+      padding: 14px 20px;
+      border-radius: 10px;
+      box-shadow: var(--shadow-lg);
+      border-left: 4px solid var(--wave-400);
+      font-size: 13.5px;
+      font-weight: 600;
+      display: none;
+      max-width: 380px;
+    }
+
+    /* Responsive */
+    @media (max-width: 1100px) {
+      .services-grid { grid-template-columns: repeat(3, 1fr); }
+      .workflow-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 920px) {
+      .nav-links { display: none; }
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #FFFFFF;
+        padding: 18px 24px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow-md);
+        align-items: flex-start;
+        gap: 14px;
+      }
+      .mobile-menu-btn { display: inline-flex; }
+      .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+      .metric-cell { border-bottom: 1px solid var(--border); }
+      .flagship-grid, .pillars-layout, .about-grid, .contact-grid, .footer-grid { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .port-notes { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .hero { padding: 56px 0 80px; }
+      .metrics-grid, .services-grid, .workflow-grid, .form-grid, .bullet-list { grid-template-columns: 1fr; }
+      .brand-logo img { height: 34px; }
+      .nav-actions .btn-primary { display: none; }
+      .port-table-wrap { overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="utility-inner">
+      <div class="utility-left">
+        <span class="utility-item"><span class="pulse-dot"></span><span data-i18n="topStatus">24/7 Hong Kong Operations Desk</span></span>
+        <span class="utility-item">📍 <span data-i18n="topAddr">Sheung Wan, Hong Kong</span></span>
+      </div>
+      <div class="utility-right">
+        <a class="utility-item" href="tel:+85295967190">📞 +852 9596 7190</a>
+        <a class="utility-item" href="mailto:Gordon@wioshipping.com">✉️ Gordon@wioshipping.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand-logo" aria-label="WIO Shipping Service Limited">
+        <img src="./assets/wio-logo.png" alt="WIO SHIPPING SERVICE LIMITED 全益船務有限公司" />
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#services" data-i18n="navServices" onclick="closeMobileNav()">Services</a>
+        <a href="#why-wio" data-i18n="navWhy" onclick="closeMobileNav()">Why WIO</a>
+        <a href="#workflow" data-i18n="navWorkflow" onclick="closeMobileNav()">Operations</a>
+        <a href="#hk-port" data-i18n="navPort" onclick="closeMobileNav()">HK Port Guide</a>
+        <a href="#about" data-i18n="navAbout" onclick="closeMobileNav()">About Us</a>
+        <a href="#contact" data-i18n="navContact" onclick="closeMobileNav()">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switch">
+          <button class="lang-btn active" id="btnEn" onclick="setLang('en')">EN</button>
+          <button class="lang-btn" id="btnTc" onclick="setLang('tc')">繁</button>
+          <button class="lang-btn" id="btnSc" onclick="setLang('sc')">简</button>
+        </div>
+        <a href="#contact" class="btn btn-primary" data-i18n="navCta">Request PDA</a>
+        <button class="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-kicker" data-i18n="heroKicker">HONG KONG REGISTERED PORT AGENT · 24/7 OPERATIONS</div>
+        <h1 data-i18n="heroTitle">Whole-In-One-Stop <span class="highlight">Marine Solutions</span> in Hong Kong</h1>
+        <p class="hero-desc" data-i18n="heroDesc">
+          Dedicated ship agency, independent B&amp;C survey, bunkering coordination, stores &amp; spares, fresh water, and crew change services across Hong Kong anchorages and terminals — built on cost transparency, rapid turnaround, and trusted execution.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#contact" class="btn btn-accent" data-i18n="heroBtnPrimary">Request Port Cost (PDA) →</a>
+          <a href="#services" class="btn btn-ghost-light" data-i18n="heroBtnSecondary">Explore 7 Core Services</a>
+        </div>
+        <div class="hero-badges">
+          <span class="hero-pill" data-i18n="pill1">⚓ Ship Agency</span>
+          <span class="hero-pill" data-i18n="pill2">📋 B &amp; C Survey</span>
+          <span class="hero-pill" data-i18n="pill3">⛽ Fuel &amp; Lube Oil Bunkering</span>
+          <span class="hero-pill" data-i18n="pill4">👥 Crew Change &amp; Stores</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Metrics Strip -->
+  <div class="metrics-strip">
+    <div class="container">
+      <div class="metrics-grid">
+        <div class="metric-cell">
+          <div class="metric-num">24<span>/7</span></div>
+          <div class="metric-label" data-i18n="m1">Round-the-Clock Hong Kong Operations</div>
+        </div>
+        <div class="metric-cell">
+          <div class="metric-num">7<span>+</span></div>
+          <div class="metric-label" data-i18n="m2">Integrated Maritime Service Pillars</div>
+        </div>
+        <div class="metric-cell">
+          <div class="metric-num">&lt; 2<span> hrs</span></div>
+          <div class="metric-label" data-i18n="m3">Rapid PDA &amp; Inquiry Response</div>
+        </div>
+        <div class="metric-cell">
+          <div class="metric-num">100<span>%</span></div>
+          <div class="metric-label" data-i18n="m4">Itemized Transparent Disbursements</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 01 / Core Services -->
+  <section class="band" id="services">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow"><span class="sec-num">01</span><span data-i18n="sec1Eye">SERVICE PORTFOLIO</span></div>
+          <h2 class="sec-title" data-i18n="sec1Title">Whole-In-One-Stop Marine Services</h2>
+        </div>
+        <p class="sec-subtitle" data-i18n="sec1Sub">
+          One single point of contact in Hong Kong for shipowners, charterers, bunker traders, and ship managers — eliminating coordination friction and minimizing anchorage turnaround time.
+        </p>
+      </div>
+
+      <!-- 2 Flagship Pillars (Ship Agency & B&C Survey) -->
+      <div class="flagship-grid">
+        <article class="flagship-card">
+          <div>
+            <div class="card-top-row">
+              <span class="core-tag" data-i18n="s1Tag">Primary Pillar · 01</span>
+              <span class="card-index">AGENCY</span>
+            </div>
+            <h3 data-i18n="s1Title">Ship Agency</h3>
+            <p data-i18n="s1Desc">
+              Full local port agency for ocean-going vessels calling Hong Kong for bunkering, crew change, husbandry, or cargo operations — ensuring smooth clearance from pre-arrival to final departure.
+            </p>
+            <ul class="bullet-list">
+              <li data-i18n="s1b1">Pre-Arrival Notification (PAN) &amp; MARDEP clearance</li>
+              <li data-i18n="s1b2">South Lamma &amp; all HK anchorage coordination</li>
+              <li data-i18n="s1b3">Immigration, Port Health &amp; Customs formalities</li>
+              <li data-i18n="s1b4">Pilotage, launch boat &amp; berth scheduling</li>
+              <li data-i18n="s1b5">Owners' Protecting Agency (OPA) representation</li>
+              <li data-i18n="s1b6">Transparent PDA / FDA disbursement accounts</li>
+            </ul>
+          </div>
+          <div>
+            <a href="#contact" class="btn btn-primary" onclick="preselectService('Ship Agency')" data-i18n="sCta">Request Agency PDA →</a>
+          </div>
+        </article>
+
+        <article class="flagship-card survey-accent">
+          <div>
+            <div class="card-top-row">
+              <span class="core-tag" data-i18n="s2Tag">Core Specialty · 02</span>
+              <span class="card-index">SURVEY</span>
+            </div>
+            <h3 data-i18n="s2Title">B &amp; C Survey (Bunker &amp; Condition Survey)</h3>
+            <p data-i18n="s2Desc">
+              Independent, impartial marine survey services in Hong Kong waters to safeguard owners and charterers against quantity discrepancies, fuel quality risks, and hull/hold disputes.
+            </p>
+            <ul class="bullet-list">
+              <li data-i18n="s2b1">Bunker Quantity Survey (BQS) &amp; sounding verification</li>
+              <li data-i18n="s2b2">On-Hire / Off-Hire Bunker &amp; Condition Surveys</li>
+              <li data-i18n="s2b3">Representative fuel sampling &amp; seal witnessing</li>
+              <li data-i18n="s2b4">Tank gauging, temperature &amp; density verification</li>
+              <li data-i18n="s2b5">Photographic evidence &amp; timely survey reports</li>
+              <li data-i18n="s2b6">Dispute prevention &amp; Letter of Protest support</li>
+            </ul>
+          </div>
+          <div>
+            <a href="#contact" class="btn btn-accent" onclick="preselectService('B & C Survey')" data-i18n="s2Cta">Book a Surveyor →</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- 5 Integrated Supporting Services -->
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-icon">⛽</div>
+          <h4 data-i18n="s3Title">Fuel &amp; Lube Oil Bunkering</h4>
+          <p data-i18n="s3Desc">End-to-end coordination with Hong Kong bunker and marine lubricant suppliers, aligning barge arrival with anchorage clearance to minimize waiting time.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">📦</div>
+          <h4 data-i18n="s4Title">Stores &amp; Spares</h4>
+          <p data-i18n="s4Desc">Consolidated procurement, customs clearance, and launch delivery of deck/engine stores, provisions, bonded stores, and urgent air/sea spare parts directly to anchorage.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">💧</div>
+          <h4 data-i18n="s5Title">Fresh Water</h4>
+          <p data-i18n="s5Desc">Dependable fresh water barge supply coordinated alongside bunkering or husbandry calls at Hong Kong anchorages with verified delivery volumes.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">👥</div>
+          <h4 data-i18n="s6Title">Crew Change</h4>
+          <p data-i18n="s6Desc">Seamless sign-on/sign-off immigration permits, launch boat transfers, HKIA airport meet-and-greet, hotel arrangements, medical assistance, and Cash to Master (CTM).</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">🧭</div>
+          <h4 data-i18n="s7Title">Marine Consultancy</h4>
+          <p data-i18n="s7Desc">Practical advisory on Hong Kong Marine Department regulations, anchorage selection, port cost optimization, and operational compliance for ocean-going fleets.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 / Why WIO (5 Boss Keywords: Cost, Efficiency, Service, Professionalism, Trust) -->
+  <section class="band band-soft" id="why-wio">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow"><span class="sec-num">02</span><span data-i18n="sec2Eye">OUR FIVE CORE VALUES</span></div>
+          <h2 class="sec-title" data-i18n="sec2Title">Cost · Efficiency · Service · Professionalism · Trust</h2>
+        </div>
+        <p class="sec-subtitle" data-i18n="sec2Sub">
+          Every vessel call in Hong Kong represents tight schedules and strict budgets. Five principles guide every operation we manage.
+        </p>
+      </div>
+
+      <div class="pillars-layout">
+        <div class="pillars-list">
+          <div class="pillar-item">
+            <div class="pillar-badge">01</div>
+            <div>
+              <h4 data-i18n="p1Title">Cost — Competitive &amp; Transparent Pricing</h4>
+              <p data-i18n="p1Desc">Clear, itemized PDAs with zero hidden markups. We bundle launch boats, survey visits, and supplies to cut unnecessary port expenses.</p>
+            </div>
+          </div>
+
+          <div class="pillar-item">
+            <div class="pillar-badge">02</div>
+            <div>
+              <h4 data-i18n="p2Title">Efficiency — Fast Anchorage Turnaround</h4>
+              <p data-i18n="p2Desc">Pre-cleared documentation and synchronized bunker barge, launch, and crew scheduling help vessels complete Hong Kong calls in hours, not days.</p>
+            </div>
+          </div>
+
+          <div class="pillar-item">
+            <div class="pillar-badge">03</div>
+            <div>
+              <h4 data-i18n="p3Title">Service — True Whole-In-One-Stop Coordination</h4>
+              <p data-i18n="p3Desc">A dedicated operations coordinator manages agency, bunkering, B&amp;C survey, fresh water, stores, and crew change simultaneously — 24/7.</p>
+            </div>
+          </div>
+
+          <div class="pillar-item">
+            <div class="pillar-badge">04</div>
+            <div>
+              <h4 data-i18n="p4Title">Professionalism — Deep Local Regulatory Mastery</h4>
+              <p data-i18n="p4Desc">Experienced Hong Kong port agency and marine survey specialists fluent in Marine Department, Immigration, Customs, and dangerous goods compliance.</p>
+            </div>
+          </div>
+
+          <div class="pillar-item">
+            <div class="pillar-badge">05</div>
+            <div>
+              <h4 data-i18n="p5Title">Trust — Full Traceability &amp; Accountability</h4>
+              <p data-i18n="p5Desc">Proactive real-time milestones, photographic proof of delivery and surveys, and prompt final disbursement accounts backed by our Hong Kong office.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="visual-stack">
+          <div class="photo-card">
+            <img src="./assets/service-survey.jpg" alt="Independent Bunker & Condition Survey in Hong Kong" />
+            <div class="photo-caption" data-i18n="cap1">Independent B&amp;C Survey &amp; On-Deck Operational Oversight</div>
+          </div>
+          <div class="photo-card">
+            <img src="./assets/hk-hub.jpg" alt="Hong Kong International Maritime Hub" />
+            <div class="photo-caption" data-i18n="cap2">Headquartered in Sheung Wan, Central Hong Kong's Maritime Core</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 / Operations Workflow -->
+  <section class="band band-navy" id="workflow">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow"><span class="sec-num">03</span><span data-i18n="sec3Eye">OPERATIONAL STANDARD</span></div>
+          <h2 class="sec-title" data-i18n="sec3Title">How We Deliver Zero-Delay Port Calls</h2>
+        </div>
+        <p class="sec-subtitle" data-i18n="sec3Sub">
+          From initial inquiry to final FDA settlement, every anchorage call follows a disciplined four-stage control workflow.
+        </p>
+      </div>
+
+      <div class="workflow-grid">
+        <div class="step-card">
+          <span class="step-num">STEP 01 · PRE-ARRIVAL</span>
+          <h4 data-i18n="w1Title">Rapid PDA &amp; 24h PAN Filing</h4>
+          <p data-i18n="w1Desc">Issue itemized port cost estimate within 2 hours; file mandatory Pre-Arrival Notification (PAN) and verify anchorage allocation well ahead of ETA.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">STEP 02 · ARRIVAL</span>
+          <h4 data-i18n="w2Title">Swift Clearance &amp; Positioning</h4>
+          <p data-i18n="w2Desc">Coordinate Vessel Traffic Centre (VTC), pilotage if required, and immediate immigration/port formalities upon anchoring at South Lamma or assigned anchorage.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">STEP 03 · PARALLEL OPS</span>
+          <h4 data-i18n="w3Title">Synchronized Anchorage Execution</h4>
+          <p data-i18n="w3Desc">Align bunker barge, B&amp;C surveyor, launch boat, crew change, fresh water, and stores delivery in parallel to maximize vessel schedule efficiency.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">STEP 04 · DEPARTURE</span>
+          <h4 data-i18n="w4Title">Port Clearance &amp; Transparent FDA</h4>
+          <p data-i18n="w4Desc">Complete departure formalities without delay, provide signed survey/delivery records, and submit clear voucher-backed Final Disbursement Accounts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 / Hong Kong Port & Anchorage Guide -->
+  <section class="band" id="hk-port">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow"><span class="sec-num">04</span><span data-i18n="sec4Eye">HONG KONG PORT INTELLIGENCE</span></div>
+          <h2 class="sec-title" data-i18n="sec4Title">Key Hong Kong Anchorages We Serve</h2>
+        </div>
+        <p class="sec-subtitle" data-i18n="sec4Sub">
+          Hong Kong is one of Asia's most efficient bunkering and husbandry hubs. Below is a quick reference for vessels planning a Hong Kong call.
+        </p>
+      </div>
+
+      <div class="port-table-wrap">
+        <table class="port-table">
+          <thead>
+            <tr>
+              <th data-i18n="thCode">Code</th>
+              <th data-i18n="thAnch">Anchorage / Area</th>
+              <th data-i18n="thUse">Primary Operations</th>
+              <th data-i18n="thVessel">Typical Vessels</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="code-badge">SLA</span></td>
+              <td><strong data-i18n="a1Name">South Lamma Anchorage</strong></td>
+              <td data-i18n="a1Use">Primary ocean-going bunkering, B&amp;C survey, fresh water, stores &amp; crew change</td>
+              <td data-i18n="a1Ves">Bulk Carriers, General Cargo, Containers</td>
+            </tr>
+            <tr>
+              <td><span class="code-badge">SWLA</span></td>
+              <td><strong data-i18n="a2Name">South West Lamma Anchorage</strong></td>
+              <td data-i18n="a2Use">Deep-draft ocean-going bunkering, husbandry, and short anchorage turnaround</td>
+              <td data-i18n="a2Ves">Panamax / Capesize Bulk Carriers, Large OGVs</td>
+            </tr>
+            <tr>
+              <td><span class="code-badge">SELADG</span></td>
+              <td><strong data-i18n="a3Name">South East Lamma DG Anchorage</strong></td>
+              <td data-i18n="a3Use">Dangerous goods vessels bunkering, inspection, and compliant husbandry calls</td>
+              <td data-i18n="a3Ves">Chemical Tankers, Oil / LPG / LNG Tankers</td>
+            </tr>
+            <tr>
+              <td><span class="code-badge">PSSA / WA</span></td>
+              <td><strong data-i18n="a4Name">Pun Shan Shek &amp; Western Anchorages</strong></td>
+              <td data-i18n="a4Use">Stores &amp; spare parts delivery, crew change, harbour sheltering &amp; waiting berth</td>
+              <td data-i18n="a4Ves">General Cargo, MPV, Feeder &amp; Coastal OGVs</td>
+            </tr>
+            <tr>
+              <td><span class="code-badge">KTCT / TY</span></td>
+              <td><strong data-i18n="a5Name">Kwai Tsing Terminals &amp; Tsing Yi Berths</strong></td>
+              <td data-i18n="a5Use">Protecting Agency (OPA), crew change, stores/spares clearance &amp; lube delivery</td>
+              <td data-i18n="a5Ves">Container Vessels, Oil/Chemical Terminal Calls</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="port-notes">
+        <div class="port-note-box">
+          <strong data-i18n="pn1Title">⏱️ Mandatory 24-Hour PAN</strong>
+          <span data-i18n="pn1Desc">Hong Kong Marine Department requires Pre-Arrival Notification at least 24 hours before entering HK waters. WIO handles all filings accurately in advance.</span>
+        </div>
+        <div class="port-note-box">
+          <strong data-i18n="pn2Title">⛽ 6–8 Hour Typical Bunker Call</strong>
+          <span data-i18n="pn2Desc">Well-coordinated anchorage bunkering calls at South Lamma regularly complete within 6 to 8 hours with zero cargo berth congestion.</span>
+        </div>
+        <div class="port-note-box">
+          <strong data-i18n="pn3Title">📑 Seamless Launch &amp; Customs</strong>
+          <span data-i18n="pn3Desc">Consolidated launch scheduling from Hong Kong Island / Kowloon piers connects surveyors, crew, spare parts, and provisions cleanly to your vessel.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 / About Us -->
+  <section class="band band-soft" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <img src="./assets/hk-hub.jpg" alt="WIO Shipping Service Limited — Sheung Wan, Hong Kong" />
+          <div class="about-floating-card">
+            <div>
+              <div style="font-size:12px;color:#93C5FD;font-weight:700;letter-spacing:0.06em;">HONG KONG HEADQUARTERS</div>
+              <div style="font-size:15px;font-weight:700;">Alliance Building · Connaught Road Central</div>
+            </div>
+            <span style="font-size:24px;">⚓</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <div class="sec-eyebrow"><span class="sec-num">05</span><span data-i18n="sec5Eye">ABOUT WIO SHIPPING</span></div>
+          <h2 class="sec-title" style="margin-bottom:16px;" data-i18n="sec5Title">Your Trusted Maritime Partner in Hong Kong</h2>
+          <p data-i18n="aboutP1">
+            <strong>WIO SHIPPING SERVICE LIMITED (全益船務服務有限公司)</strong> is a Hong Kong registered local shipping agency headquartered in Sheung Wan, Connaught Road Central — the historic heart of Hong Kong's maritime industry.
+          </p>
+          <p data-i18n="aboutP2">
+            Our name reflects our promise: <strong>Whole-In-One-Stop Marine Solutions</strong>. Whether your vessel calls Hong Kong for rapid anchorage bunkering, independent B&amp;C survey, crew change, fresh water, or urgent spare parts delivery, our team coordinates every local stakeholder under one accountable desk.
+          </p>
+          <div class="slogan-quote" data-i18n="aboutQuote">
+            “Whole-In-One-Stop Marine Solutions — balancing cost discipline, operational speed, and uncompromising reliability on every port call.”
+          </div>
+          <a href="#contact" class="btn btn-primary" data-i18n="aboutBtn">Connect With Our Hong Kong Desk →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 / 24/7 Inquiry & Contact -->
+  <section class="band" id="contact">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-eyebrow"><span class="sec-num">06</span><span data-i18n="sec6Eye">24/7 OPERATIONS &amp; INQUIRY</span></div>
+          <h2 class="sec-title" data-i18n="sec6Title">Request a PDA or Service Quote</h2>
+        </div>
+        <p class="sec-subtitle" data-i18n="sec6Sub">
+          Share your vessel's ETA and required services below, or reach our Hong Kong operations director directly via phone, WhatsApp, or email.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3 data-i18n="cTitle">Direct Hong Kong Desk</h3>
+          <p class="lead" data-i18n="cLead">WIO SHIPPING SERVICE LIMITED · 全益船務服務有限公司</p>
+
+          <div class="contact-list">
+            <div class="contact-row">
+              <div class="contact-icon">👤</div>
+              <div>
+                <small data-i18n="cDirectorLbl">Director</small>
+                <strong>Gordon Nie · 聂嘉彤</strong>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon">📞</div>
+              <div>
+                <small data-i18n="cHkTelLbl">Hong Kong (24/7 Tel &amp; WhatsApp)</small>
+                <a href="tel:+85295967190">+852 9596 7190</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon">📱</div>
+              <div>
+                <small data-i18n="cCnTelLbl">Mainland China Mobile</small>
+                <a href="tel:+8618601712859">+86 186 0171 2859</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <small data-i18n="cEmailLbl">Email</small>
+                <a href="mailto:Gordon@wioshipping.com">Gordon@wioshipping.com</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-icon">🏢</div>
+              <div>
+                <small data-i18n="cAddrLbl">Hong Kong Office</small>
+                <strong style="font-size:14px; line-height:1.5; display:block;" data-i18n="cAddrVal">A/16F, Alliance Building, 133 Connaught Road Central, Sheung Wan, Hong Kong.</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-btns">
+            <a class="btn btn-whatsapp" href="https://wa.me/85295967190?text=Hello%20WIO%20Shipping%2C%20we%20would%20like%20to%20inquire%20about%20Hong%20Kong%20port%20agency%20services." target="_blank" rel="noopener">💬 WhatsApp</a>
+            <button class="btn btn-ghost-light" type="button" onclick="copyEmail()" data-i18n="btnCopyEmail">📋 Copy Email</button>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3 data-i18n="fTitle">Online PDA / Service Inquiry</h3>
+          <p class="form-sub" data-i18n="fSub">Fill in basic vessel details for a fast, transparent Proforma Disbursement Account (PDA).</p>
+
+          <form id="inquiryForm" onsubmit="handleInquirySubmit(event)">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="fVessel" data-i18n="lblVessel">Vessel Name *</label>
+                <input id="fVessel" type="text" required placeholder="e.g. MV PACIFIC STAR" />
+              </div>
+              <div class="form-group">
+                <label for="fImo" data-i18n="lblImo">IMO / Vessel Type</label>
+                <input id="fImo" type="text" placeholder="e.g. IMO 9876543 / Bulk Carrier" />
+              </div>
+              <div class="form-group">
+                <label for="fEta" data-i18n="lblEta">Expected ETA (Hong Kong)</label>
+                <input id="fEta" type="date" />
+              </div>
+              <div class="form-group">
+                <label for="fEmail" data-i18n="lblYourEmail">Your Company &amp; Email *</label>
+                <input id="fEmail" type="email" required placeholder="ops@yourcompany.com" />
+              </div>
+
+              <div class="form-group full">
+                <label data-i18n="lblServices">Services Required</label>
+                <div class="checkbox-grid" id="serviceCheckboxes">
+                  <label class="chk-chip"><input type="checkbox" value="Ship Agency" checked /> <span data-i18n="chk1">Ship Agency</span></label>
+                  <label class="chk-chip"><input type="checkbox" value="B & C Survey" /> <span data-i18n="chk2">B &amp; C Survey</span></label>
+                  <label class="chk-chip"><input type="checkbox" value="Fuel & Lube Oil Bunkering" /> <span data-i18n="chk3">Bunkering</span></label>
+                  <label class="chk-chip"><input type="checkbox" value="Stores & Spares" /> <span data-i18n="chk4">Stores &amp; Spares</span></label>
+                  <label class="chk-chip"><input type="checkbox" value="Fresh Water" /> <span data-i18n="chk5">Fresh Water</span></label>
+                  <label class="chk-chip"><input type="checkbox" value="Crew Change" /> <span data-i18n="chk6">Crew Change</span></label>
+                  <label class="chk-chip"><input type="checkbox" value="Marine Consultancy" /> <span data-i18n="chk7">Consultancy</span></label>
+                </div>
+              </div>
+
+              <div class="form-group full">
+                <label for="fRemarks" data-i18n="lblRemarks">Port Call Details / Remarks</label>
+                <textarea id="fRemarks" rows="3" placeholder="Bunker quantity, anchorage preference, crew numbers, or special requirements..."></textarea>
+              </div>
+
+              <div class="form-group full">
+                <button type="submit" class="btn btn-primary" style="width:100%; padding:13px;" data-i18n="btnSubmit">Send Inquiry to Gordon@wioshipping.com →</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo-box">
+            <img src="./assets/wio-logo.png" alt="WIO SHIPPING SERVICE LIMITED" />
+          </div>
+          <p style="font-size:13.5px; max-width:360px; line-height:1.7;" data-i18n="footDesc">
+            Whole-In-One-Stop Marine Solutions in Hong Kong. Registered local ship agency serving global owners, charterers, and ship managers 24/7.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h5 data-i18n="footLinks">Navigation</h5>
+          <ul>
+            <li><a href="#services" data-i18n="navServices">Services</a></li>
+            <li><a href="#why-wio" data-i18n="navWhy">Why WIO</a></li>
+            <li><a href="#workflow" data-i18n="navWorkflow">Operations</a></li>
+            <li><a href="#hk-port" data-i18n="navPort">HK Port Guide</a></li>
+            <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5 data-i18n="footContact">Hong Kong Office</h5>
+          <ul>
+            <li>A/16F, Alliance Building, 133 Connaught Road Central, Sheung Wan, Hong Kong</li>
+            <li>Tel: +852 9596 7190 / +86 186 0171 2859</li>
+            <li>Email: Gordon@wioshipping.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 WIO SHIPPING SERVICE LIMITED (全益船務服務有限公司). All Rights Reserved.</span>
+        <span data-i18n="footTag">Whole-In-One-Stop Marine Solutions · Hong Kong</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+<script>
+const I18N = {
+  en: {
+    topStatus: "24/7 Hong Kong Operations Desk",
+    topAddr: "Sheung Wan, Hong Kong",
+    navServices: "Services",
+    navWhy: "Why WIO",
+    navWorkflow: "Operations",
+    navPort: "HK Port Guide",
+    navAbout: "About Us",
+    navContact: "Contact",
+    navCta: "Request PDA",
+    heroKicker: "HONG KONG REGISTERED PORT AGENT · 24/7 OPERATIONS",
+    heroTitle: 'Whole-In-One-Stop <span class="highlight">Marine Solutions</span> in Hong Kong',
+    heroDesc: "Dedicated ship agency, independent B&C survey, bunkering coordination, stores & spares, fresh water, and crew change services across Hong Kong anchorages and terminals — built on cost transparency, rapid turnaround, and trusted execution.",
+    heroBtnPrimary: "Request Port Cost (PDA) →",
+    heroBtnSecondary: "Explore 7 Core Services",
+    pill1: "⚓ Ship Agency",
+    pill2: "📋 B & C Survey",
+    pill3: "⛽ Fuel & Lube Oil Bunkering",
+    pill4: "👥 Crew Change & Stores",
+    m1: "Round-the-Clock Hong Kong Operations",
+    m2: "Integrated Maritime Service Pillars",
+    m3: "Rapid PDA & Inquiry Response",
+    m4: "Itemized Transparent Disbursements",
+    sec1Eye: "SERVICE PORTFOLIO",
+    sec1Title: "Whole-In-One-Stop Marine Services",
+    sec1Sub: "One single point of contact in Hong Kong for shipowners, charterers, bunker traders, and ship managers — eliminating coordination friction and minimizing anchorage turnaround time.",
+    s1Tag: "Primary Pillar · 01",
+    s1Title: "Ship Agency",
+    s1Desc: "Full local port agency for ocean-going vessels calling Hong Kong for bunkering, crew change, husbandry, or cargo operations — ensuring smooth clearance from pre-arrival to final departure.",
+    s1b1: "Pre-Arrival Notification (PAN) & MARDEP clearance",
+    s1b2: "South Lamma & all HK anchorage coordination",
+    s1b3: "Immigration, Port Health & Customs formalities",
+    s1b4: "Pilotage, launch boat & berth scheduling",
+    s1b5: "Owners' Protecting Agency (OPA) representation",
+    s1b6: "Transparent PDA / FDA disbursement accounts",
+    sCta: "Request Agency PDA →",
+    s2Tag: "Core Specialty · 02",
+    s2Title: "B & C Survey (Bunker & Condition Survey)",
+    s2Desc: "Independent, impartial marine survey services in Hong Kong waters to safeguard owners and charterers against quantity discrepancies, fuel quality risks, and hull/hold disputes.",
+    s2b1: "Bunker Quantity Survey (BQS) & sounding verification",
+    s2b2: "On-Hire / Off-Hire Bunker & Condition Surveys",
+    s2b3: "Representative fuel sampling & seal witnessing",
+    s2b4: "Tank gauging, temperature & density verification",
+    s2b5: "Photographic evidence & timely survey reports",
+    s2b6: "Dispute prevention & Letter of Protest support",
+    s2Cta: "Book a Surveyor →",
+    s3Title: "Fuel & Lube Oil Bunkering",
+    s3Desc: "End-to-end coordination with Hong Kong bunker and marine lubricant suppliers, aligning barge arrival with anchorage clearance to minimize waiting time.",
+    s4Title: "Stores & Spares",
+    s4Desc: "Consolidated procurement, customs clearance, and launch delivery of deck/engine stores, provisions, bonded stores, and urgent air/sea spare parts directly to anchorage.",
+    s5Title: "Fresh Water",
+    s5Desc: "Dependable fresh water barge supply coordinated alongside bunkering or husbandry calls at Hong Kong anchorages with verified delivery volumes.",
+    s6Title: "Crew Change",
+    s6Desc: "Seamless sign-on/sign-off immigration permits, launch boat transfers, HKIA airport meet-and-greet, hotel arrangements, medical assistance, and Cash to Master (CTM).",
+    s7Title: "Marine Consultancy",
+    s7Desc: "Practical advisory on Hong Kong Marine Department regulations, anchorage selection, port cost optimization, and operational compliance for ocean-going fleets.",
+    sec2Eye: "OUR FIVE CORE VALUES",
+    sec2Title: "Cost · Efficiency · Service · Professionalism · Trust",
+    sec2Sub: "Every vessel call in Hong Kong represents tight schedules and strict budgets. Five principles guide every operation we manage.",
+    p1Title: "Cost — Competitive & Transparent Pricing",
+    p1Desc: "Clear, itemized PDAs with zero hidden markups. We bundle launch boats, survey visits, and supplies to cut unnecessary port expenses.",
+    p2Title: "Efficiency — Fast Anchorage Turnaround",
+    p2Desc: "Pre-cleared documentation and synchronized bunker barge, launch, and crew scheduling help vessels complete Hong Kong calls in hours, not days.",
+    p3Title: "Service — True Whole-In-One-Stop Coordination",
+    p3Desc: "A dedicated operations coordinator manages agency, bunkering, B&C survey, fresh water, stores, and crew change simultaneously — 24/7.",
+    p4Title: "Professionalism — Deep Local Regulatory Mastery",
+    p4Desc: "Experienced Hong Kong port agency and marine survey specialists fluent in Marine Department, Immigration, Customs, and dangerous goods compliance.",
+    p5Title: "Trust — Full Traceability & Accountability",
+    p5Desc: "Proactive real-time milestones, photographic proof of delivery and surveys, and prompt final disbursement accounts backed by our Hong Kong office.",
+    cap1: "Independent B&C Survey & On-Deck Operational Oversight",
+    cap2: "Headquartered in Sheung Wan, Central Hong Kong's Maritime Core",
+    sec3Eye: "OPERATIONAL STANDARD",
+    sec3Title: "How We Deliver Zero-Delay Port Calls",
+    sec3Sub: "From initial inquiry to final FDA settlement, every anchorage call follows a disciplined four-stage control workflow.",
+    w1Title: "Rapid PDA & 24h PAN Filing",
+    w1Desc: "Issue itemized port cost estimate within 2 hours; file mandatory Pre-Arrival Notification (PAN) and verify anchorage allocation well ahead of ETA.",
+    w2Title: "Swift Clearance & Positioning",
+    w2Desc: "Coordinate Vessel Traffic Centre (VTC), pilotage if required, and immediate immigration/port formalities upon anchoring at South Lamma or assigned anchorage.",
+    w3Title: "Synchronized Anchorage Execution",
+    w3Desc: "Align bunker barge, B&C surveyor, launch boat, crew change, fresh water, and stores delivery in parallel to maximize vessel schedule efficiency.",
+    w4Title: "Port Clearance & Transparent FDA",
+    w4Desc: "Complete departure formalities without delay, provide signed survey/delivery records, and submit clear voucher-backed Final Disbursement Accounts.",
+    sec4Eye: "HONG KONG PORT INTELLIGENCE",
+    sec4Title: "Key Hong Kong Anchorages We Serve",
+    sec4Sub: "Hong Kong is one of Asia's most efficient bunkering and husbandry hubs. Below is a quick reference for vessels planning a Hong Kong call.",
+    thCode: "Code",
+    thAnch: "Anchorage / Area",
+    thUse: "Primary Operations",
+    thVessel: "Typical Vessels",
+    a1Name: "South Lamma Anchorage",
+    a1Use: "Primary ocean-going bunkering, B&C survey, fresh water, stores & crew change",
+    a1Ves: "Bulk Carriers, General Cargo, Containers",
+    a2Name: "South West Lamma Anchorage",
+    a2Use: "Deep-draft ocean-going bunkering, husbandry, and short anchorage turnaround",
+    a2Ves: "Panamax / Capesize Bulk Carriers, Large OGVs",
+    a3Name: "South East Lamma DG Anchorage",
+    a3Use: "Dangerous goods vessels bunkering, inspection, and compliant husbandry calls",
+    a3Ves: "Chemical Tankers, Oil / LPG / LNG Tankers",
+    a4Name: "Pun Shan Shek & Western Anchorages",
+    a4Use: "Stores & spare parts delivery, crew change, harbour sheltering & waiting berth",
+    a4Ves: "General Cargo, MPV, Feeder & Coastal OGVs",
+    a5Name: "Kwai Tsing Terminals & Tsing Yi Berths",
+    a5Use: "Protecting Agency (OPA), crew change, stores/spares clearance & lube delivery",
+    a5Ves: "Container Vessels, Oil/Chemical Terminal Calls",
+    pn1Title: "⏱️ Mandatory 24-Hour PAN",
+    pn1Desc: "Hong Kong Marine Department requires Pre-Arrival Notification at least 24 hours before entering HK waters. WIO handles all filings accurately in advance.",
+    pn2Title: "⛽ 6–8 Hour Typical Bunker Call",
+    pn2Desc: "Well-coordinated anchorage bunkering calls at South Lamma regularly complete within 6 to 8 hours with zero cargo berth congestion.",
+    pn3Title: "📑 Seamless Launch & Customs",
+    pn3Desc: "Consolidated launch scheduling from Hong Kong Island / Kowloon piers connects surveyors, crew, spare parts, and provisions cleanly to your vessel.",
+    sec5Eye: "ABOUT WIO SHIPPING",
+    sec5Title: "Your Trusted Maritime Partner in Hong Kong",
+    aboutP1: "<strong>WIO SHIPPING SERVICE LIMITED (全益船務服務有限公司)</strong> is a Hong Kong registered local shipping agency headquartered in Sheung Wan, Connaught Road Central — the historic heart of Hong Kong's maritime industry.",
+    aboutP2: "Our name reflects our promise: <strong>Whole-In-One-Stop Marine Solutions</strong>. Whether your vessel calls Hong Kong for rapid anchorage bunkering, independent B&C survey, crew change, fresh water, or urgent spare parts delivery, our team coordinates every local stakeholder under one accountable desk.",
+    aboutQuote: "“Whole-In-One-Stop Marine Solutions — balancing cost discipline, operational speed, and uncompromising reliability on every port call.”",
+    aboutBtn: "Connect With Our Hong Kong Desk →",
+    sec6Eye: "24/7 OPERATIONS & INQUIRY",
+    sec6Title: "Request a PDA or Service Quote",
+    sec6Sub: "Share your vessel's ETA and required services below, or reach our Hong Kong operations director directly via phone, WhatsApp, or email.",
+    cTitle: "Direct Hong Kong Desk",
+    cLead: "WIO SHIPPING SERVICE LIMITED · 全益船務服務有限公司",
+    cDirectorLbl: "Director",
+    cHkTelLbl: "Hong Kong (24/7 Tel & WhatsApp)",
+    cCnTelLbl: "Mainland China Mobile",
+    cEmailLbl: "Email",
+    cAddrLbl: "Hong Kong Office",
+    cAddrVal: "A/16F, Alliance Building, 133 Connaught Road Central, Sheung Wan, Hong Kong.",
+    btnCopyEmail: "📋 Copy Email",
+    fTitle: "Online PDA / Service Inquiry",
+    fSub: "Fill in basic vessel details for a fast, transparent Proforma Disbursement Account (PDA).",
+    lblVessel: "Vessel Name *",
+    lblImo: "IMO / Vessel Type",
+    lblEta: "Expected ETA (Hong Kong)",
+    lblYourEmail: "Your Company & Email *",
+    lblServices: "Services Required",
+    chk1: "Ship Agency",
+    chk2: "B & C Survey",
+    chk3: "Bunkering",
+    chk4: "Stores & Spares",
+    chk5: "Fresh Water",
+    chk6: "Crew Change",
+    chk7: "Consultancy",
+    lblRemarks: "Port Call Details / Remarks",
+    btnSubmit: "Send Inquiry to Gordon@wioshipping.com →",
+    footDesc: "Whole-In-One-Stop Marine Solutions in Hong Kong. Registered local ship agency serving global owners, charterers, and ship managers 24/7.",
+    footLinks: "Navigation",
+    footContact: "Hong Kong Office",
+    footTag: "Whole-In-One-Stop Marine Solutions · Hong Kong"
+  },
+  tc: {
+    topStatus: "7×24 香港船務調度中心",
+    topAddr: "香港上環干諾道中",
+    navServices: "核心服務",
+    navWhy: "五大優勢",
+    navWorkflow: "作業流程",
+    navPort: "香港港口指南",
+    navAbout: "關於全益",
+    navContact: "聯絡詢價",
+    navCta: "獲取港口估價 (PDA)",
+    heroKicker: "香港註冊本地船務代理 · 7×24 全天候響應",
+    heroTitle: '香港一站式<span class="highlight">遠洋船舶海事解決方案</span>',
+    heroDesc: "全益船務服務有限公司專注香港錨地及碼頭遠洋船舶代理、獨立加油及船況檢驗（B&C Survey）、燃油潤滑油加注協調、物料備件、淡水補給及船員換班——以成本優勢、高效周轉與專業信賴，助您的船隊零延誤通關靠泊。",
+    heroBtnPrimary: "立即索取港口使費估算 (PDA) →",
+    heroBtnSecondary: "瀏覽 7 大核心服務",
+    pill1: "⚓ 船舶代理",
+    pill2: "📋 加油及船況檢驗",
+    pill3: "⛽ 燃油及潤滑油加注",
+    pill4: "👥 船員換班與物料補給",
+    m1: "香港全天候 7×24 船務值班",
+    m2: "大核心海事服務一站式協同",
+    m3: "快速響應 PDA 與報價諮詢",
+    m4: "透明逐項列明使費單據",
+    sec1Eye: "核心業務板塊",
+    sec1Title: "Whole-In-One-Stop 全站式海事服務",
+    sec1Sub: "為全球船東、租家、油商及船舶管理公司提供香港單一窗口對接，大幅減少多方溝通內耗，顯著壓縮錨地停留時間。",
+    s1Tag: "核心主業 · 01",
+    s1Title: "船舶代理（Ship Agency）",
+    s1Desc: "全面承接遠洋船舶掛靠香港加油、換班、物料補給及裝卸作業之進出口清關代理，從抵港前預申報到離港結算全程把控。",
+    s1b1: "抵港 24 小時前預申報（PAN）及海事處手續",
+    s1b2: "南丫南 / 西南 / 東南危險品等全港錨地協調",
+    s1b3: "入境處、港口衛生處及海關聯檢通關",
+    s1b4: "引航、交通艇調度與泊位安排",
+    s1b5: "船東保護代理（OPA）權益維護",
+    s1b6: "清晰透明的 PDA / FDA 港口使費結算",
+    sCta: "索取船代 PDA 估價 →",
+    s2Tag: "王牌專項 · 02",
+    s2Title: "加油及船況檢驗（B & C Survey）",
+    s2Desc: "提供獨立、公正的香港水域海事檢驗服務，嚴格把關燃油計量與品質、交還船狀態，切實保障船東與租家商業利益。",
+    s2b1: "加油數量檢驗（BQS）及油艙測深核對",
+    s2b2: "起租 / 還船燃油與船況檢驗（On/Off-Hire）",
+    s2b3: "規範油樣採集、鉛封見證與送檢協調",
+    s2b4: "油溫、密度及實際交付量複核",
+    s2b5: "現場影像留證與及時出具專業檢驗報告",
+    s2b6: "短量爭議預防與抗議書（LOP）支持",
+    s2Cta: "預約獨立檢驗師 →",
+    s3Title: "燃油及潤滑油加注協調",
+    s3Desc: "緊密對接香港燃油與船用潤滑油供應商，精準銜接加油駁船與錨地清關節點，壓縮船舶等油與停泊時間。",
+    s4Title: "物料與備件供應",
+    s4Desc: "統籌甲板/機艙物料、新鮮伙食、免稅品採購，及海空運緊急備件清關與交通艇直達錨地送船。",
+    s5Title: "淡水補給（Fresh Water）",
+    s5Desc: "於香港各錨地同步安排水駁供應船用淡水，與加油或換班作業並行，確保水質與計量準確可靠。",
+    s6Title: "船員換班與岸上事務",
+    s6Desc: "一站辦理船員上下船入境批文、交通艇接送、香港機場接機、酒店住宿、就醫協助及船長備用金（CTM）交付。",
+    s7Title: "海事諮詢（Marine Consultancy）",
+    s7Desc: "提供香港海事處最新法規解讀、錨地選址優化、靠港成本控管與合規操作顧問服務。",
+    sec2Eye: "全益五大核心價值",
+    sec2Title: "成本 · 效率 · 服務 · 專業 · 信賴",
+    sec2Sub: "每一航次掛靠香港都關乎緊迫船期與嚴格預算，五大核心準則貫穿我們每一筆委託。",
+    p1Title: "成本（Cost）— 價格具競爭力且完全透明",
+    p1Desc: "PDA 逐項列明、無隱性加價；透過統籌交通艇併航、檢驗與物料配送，切實幫船東節省靠港綜合開支。",
+    p2Title: "效率（Efficiency）— 錨地極速周轉不壓船",
+    p2Desc: "靠港前完成預審單證，並行銜接加油駁船、檢驗師、交通艇與換班節點，助力遠洋船數小時內高效離港。",
+    p3Title: "服務（Service）— 真正 Whole-In-One-Stop 一站式",
+    p3Desc: "專屬操作窗口 7×24 統籌代理、加油、B&C 檢驗、淡水、物料與換班，船方免於多頭溝通。",
+    p4Title: "專業（Professionalism）— 深耕香港海事合規",
+    p4Desc: "熟悉香港海事處、入境處、海關及危險品錨地規則的資深團隊，從容應對各類複雜靠港需求。",
+    p5Title: "信賴（Trust）— 全程留痕、履約可靠",
+    p5Desc: "關鍵節點實時回報、現場照片與單據留證齊全、FDA 結算準時清晰，贏得全球船東長期託付。",
+    cap1: "獨立 B&C 船況/加油檢驗與現場作業監管",
+    cap2: "立足香港上環干諾道中核心航運商務區",
+    sec3Eye: "標準化作業流程",
+    sec3Title: "四步保障香港靠港零延誤",
+    sec3Sub: "從收到詢價到最終 FDA 結算，每個錨地航次皆按嚴謹四階段節點管控。",
+    w1Title: "2 小時內 PDA 及抵港前申報",
+    w1Desc: "迅速出具明細港口使費估算；提前 24 小時以上辦妥強制預抵通知（PAN）並確認錨地安排。",
+    w2Title: "極速通關與錨位銜接",
+    w2Desc: "緊密對接海事處船隻航行監察中心（VTC）、引航及入境清關手續，確保船舶抵錨即進入作業。",
+    w3Title: "多線並行錨地作業",
+    w3Desc: "同步調度加油駁船、B&C 檢驗師、水駁、交通艇換班及物料備件上船，最大化壓縮在港時長。",
+    w4Title: "準時離港與透明結算",
+    w4Desc: "無縫辦妥出口清關，第一時間提交簽署單據與檢驗報告，並附完整憑證呈報最終使費帳單（FDA）。",
+    sec4Eye: "香港港口實務參考",
+    sec4Title: "我們常駐服務的香港核心錨地與碼頭",
+    sec4Sub: "香港是亞洲效率領先的遠洋船加油與船務補給樞紐，以下為常規掛靠錨地速覽。",
+    thCode: "代碼",
+    thAnch: "錨地 / 區域",
+    thUse: "主要作業場景",
+    thVessel: "常見船型",
+    a1Name: "南丫南錨地（South Lamma）",
+    a1Use: "香港核心遠洋加油、B&C 檢驗、淡水補給、物料上船及船員換班",
+    a1Ves: "散貨船、雜貨船、集裝箱船",
+    a2Name: "南丫西南錨地（South West Lamma）",
+    a2Use: "深水吃水遠洋船加油、船東事務及短停快速周轉",
+    a2Ves: "巴拿馬型 / 好望角型大型散貨船",
+    a3Name: "南丫東南危險品錨地（SE Lamma DG）",
+    a3Use: "危險品船舶合規加油、檢驗及配套船務服務",
+    a3Ves: "化學品船、油輪、LPG / LNG 氣體船",
+    a4Name: "盤山石及西面錨地（Pun Shan Shek / Western）",
+    a4Use: "備件與物料配送、船員換班、避風及候泊",
+    a4Ves: "雜貨船、多用途船、近洋支線船",
+    a5Name: "葵青貨櫃碼頭及青衣油庫泊位",
+    a5Use: "保護代理（OPA）、船員換班、物料備件清關及滑油配送",
+    a5Ves: "集裝箱班輪、油化碼頭靠泊船",
+    pn1Title: "⏱️ 24 小時前強制預抵申報（PAN）",
+    pn1Desc: "香港海事處規定遠洋船進入香港水域前不少於 24 小時須提交預抵通知，全益團隊提前精準代辦。",
+    pn2Title: "⛽ 典型加油錨地周轉 6–8 小時",
+    pn2Desc: "銜接順暢的南丫錨地加油航次通常可在 6 至 8 小時內完工離港，無需排隊等碼頭泊位。",
+    pn3Title: "📑 交通艇與備件清關無縫對接",
+    pn3Desc: "統籌港島及九龍碼頭交通艇發班，把檢驗師、換班船員、急件備件與新鮮伙食一次準時送達船邊。",
+    sec5Eye: "關於全益船務",
+    sec5Title: "值得託付的香港海事合作夥伴",
+    aboutP1: "<strong>全益船務服務有限公司（WIO SHIPPING SERVICE LIMITED）</strong>為香港註冊本地船務代理，總部位於香港上環干諾道中誠興商業大廈——立足香港核心航運商務樞紐。",
+    aboutP2: "公司名稱 <strong>WIO</strong> 代表我們的服務理念：<strong>Whole-In-One-Stop Marine Solutions（全站式海事解決方案）</strong>。無論您的船舶來港加油、安排 B&C 檢驗、船員換班或緊急補給，我們都以單一責任窗口為您高效落地。",
+    aboutQuote: "「Whole-In-One-Stop Marine Solutions — 在每一次靠港中，實現成本最優、效率領先與長久信賴。」",
+    aboutBtn: "即時聯繫香港調度團隊 →",
+    sec6Eye: "7×24 服務與詢價",
+    sec6Title: "索取港口使費估算（PDA）或業務諮詢",
+    sec6Sub: "填寫船舶預計抵港資訊與所需服務，或直接透過電話、WhatsApp 及電郵聯繫我們的香港董事。",
+    cTitle: "直連香港營運中心",
+    cLead: "WIO SHIPPING SERVICE LIMITED · 全益船務服務有限公司",
+    cDirectorLbl: "董事（Director）",
+    cHkTelLbl: "香港 7×24 電話 & WhatsApp",
+    cCnTelLbl: "中國內地手機",
+    cEmailLbl: "業務電郵",
+    cAddrLbl: "香港辦公地址",
+    cAddrVal: "香港上環干諾道中 133 號誠興商業大廈 16 樓 A 室",
+    btnCopyEmail: "📋 複製電郵",
+    fTitle: "線上 PDA / 船務服務詢價單",
+    fSub: "填寫基本船舶與預抵資訊，我們將於 2 小時內回覆清晰透明的使費預算。",
+    lblVessel: "船名（Vessel Name）*",
+    lblImo: "IMO 編號 / 船型",
+    lblEta: "預計抵港日期（ETA）",
+    lblYourEmail: "貴司聯絡電郵 *",
+    lblServices: "所需服務項目",
+    chk1: "船舶代理",
+    chk2: "B&C 檢驗",
+    chk3: "加油協調",
+    chk4: "物料與備件",
+    chk5: "淡水補給",
+    chk6: "船員換班",
+    chk7: "海事諮詢",
+    lblRemarks: "靠港詳情 / 備註說明",
+    btnSubmit: "發送詢價至 Gordon@wioshipping.com →",
+    footDesc: "香港全站式海事解決方案。香港註冊本地船務代理，7×24 服務全球船東、租家及船舶管理公司。",
+    footLinks: "快速導覽",
+    footContact: "香港總部",
+    footTag: "Whole-In-One-Stop Marine Solutions · 香港"
+  },
+  sc: {
+    topStatus: "7×24 香港船务调度中心",
+    topAddr: "香港上环干诺道中",
+    navServices: "核心服务",
+    navWhy: "五大优势",
+    navWorkflow: "作业流程",
+    navPort: "香港港口指南",
+    navAbout: "关于全益",
+    navContact: "联系询价",
+    navCta: "获取港口估价 (PDA)",
+    heroKicker: "香港注册本地船务代理 · 7×24 全天候响应",
+    heroTitle: '香港一站式<span class="highlight">远洋船舶海事解决方案</span>',
+    heroDesc: "全益船务服务有限公司专注香港锚地及码头远洋船舶代理、独立加油及船况检验（B&C Survey）、燃油润滑油加注协调、物料备件、淡水补给及船员换班——以成本优势、高效周转与专业信赖，助您的船队零延误通关靠泊。",
+    heroBtnPrimary: "立即索取港口使费估算 (PDA) →",
+    heroBtnSecondary: "浏览 7 大核心服务",
+    pill1: "⚓ 船舶代理",
+    pill2: "📋 加油及船况检验",
+    pill3: "⛽ 燃油及润滑油加注",
+    pill4: "👥 船员换班与物料补给",
+    m1: "香港全天候 7×24 船务值班",
+    m2: "大核心海事服务一站式协同",
+    m3: "快速响应 PDA 与报价咨询",
+    m4: "透明逐项列明使费单据",
+    sec1Eye: "核心业务板块",
+    sec1Title: "Whole-In-One-Stop 全站式海事服务",
+    sec1Sub: "为全球船东、租家、油商及船舶管理公司提供香港单一窗口对接，大幅减少多方沟通内耗，显著压缩锚地停留时间。",
+    s1Tag: "核心主业 · 01",
+    s1Title: "船舶代理（Ship Agency）",
+    s1Desc: "全面承接远洋船舶挂靠香港加油、换班、物料补给及装卸作业的进出口清关代理，从抵港前预申报到离港结算全程把控。",
+    s1b1: "抵港 24 小时前预申报（PAN）及海事处手续",
+    s1b2: "南丫南 / 西南 / 东南危险品等全港锚地协调",
+    s1b3: "入境处、港口卫生处及海关联检通关",
+    s1b4: "引航、交通艇调度与泊位安排",
+    s1b5: "船东保护代理（OPA）权益维护",
+    s1b6: "清晰透明的 PDA / FDA 港口使费结算",
+    sCta: "索取船代 PDA 估价 →",
+    s2Tag: "王牌专项 · 02",
+    s2Title: "加油及船况检验（B & C Survey）",
+    s2Desc: "提供独立、公正的香港水域海事检验服务，严格把关燃油计量与品质、交还船状态，切实保障船东与租家商业利益。",
+    s2b1: "加油数量检验（BQS）及油舱测深核对",
+    s2b2: "起租 / 还船燃油与船况检验（On/Off-Hire）",
+    s2b3: "规范油样采集、铅封见证与送检协调",
+    s2b4: "油温、密度及实际交付量复核",
+    s2b5: "现场影像留证与及时出具专业检验报告",
+    s2b6: "短量争议预防与抗议书（LOP）支持",
+    s2Cta: "预约独立检验师 →",
+    s3Title: "燃油及润滑油加注协调",
+    s3Desc: "紧密对接香港燃油与船用润滑油供应商，精准衔接加油驳船与锚地清关节点，压缩船舶等油与停泊时间。",
+    s4Title: "物料与备件供应",
+    s4Desc: "统筹甲板/机舱物料、新鲜伙食、免税品采购，及海空运紧急备件清关与交通艇直达锚地送船。",
+    s5Title: "淡水补给（Fresh Water）",
+    s5Desc: "于香港各锚地同步安排水驳供应船用淡水，与加油或换班作业并行，确保水质与计量准确可靠。",
+    s6Title: "船员换班与岸上事务",
+    s6Desc: "一站办理船员上下船入境批文、交通艇接送、香港机场接机、酒店住宿、就医协助及船长备用金（CTM）交付。",
+    s7Title: "海事咨询（Marine Consultancy）",
+    s7Desc: "提供香港海事处最新法规解读、锚地选址优化、靠港成本控管与合规操作顾问服务。",
+    sec2Eye: "全益五大核心价值",
+    sec2Title: "成本 · 效率 · 服务 · 专业 · 信赖",
+    sec2Sub: "每一航次挂靠香港都关乎紧迫船期与严格预算，五大核心准则贯穿我们每一笔委托。",
+    p1Title: "成本（Cost）— 价格具竞争力且完全透明",
+    p1Desc: "PDA 逐项列明、无隐性加价；通过统筹交通艇拼航、检验与物料配送，切实帮船东节省靠港综合开支。",
+    p2Title: "效率（Efficiency）— 锚地极速周转不压船",
+    p2Desc: "靠港前完成预审单证，并行衔接加油驳船、检验师、交通艇与换班节点，助力远洋船数小时内高效离港。",
+    p3Title: "服务（Service）— 真正 Whole-In-One-Stop 一站式",
+    p3Desc: "专属操作窗口 7×24 统筹代理、加油、B&C 检验、淡水、物料与换班，船方免于多头沟通。",
+    p4Title: "专业（Professionalism）— 深耕香港海事合规",
+    p4Desc: "熟悉香港海事处、入境处、海关及危险品锚地规则的资深团队，从容应对各类复杂靠港需求。",
+    p5Title: "信赖（Trust）— 全程留痕、履约可靠",
+    p5Desc: "关键节点实时回报、现场照片与单据留证齐全、FDA 结算准时清晰，赢得全球船东长期托付。",
+    cap1: "独立 B&C 船况/加油检验与现场作业监管",
+    cap2: "立足香港上环干诺道中核心航运商务区",
+    sec3Eye: "标准化作业流程",
+    sec3Title: "四步保障香港靠港零延误",
+    sec3Sub: "从收到询价到最终 FDA 结算，每个锚地航次皆按严谨四阶段节点管控。",
+    w1Title: "2 小时内 PDA 及抵港前申报",
+    w1Desc: "迅速出具明细港口使费估算；提前 24 小时以上办妥强制预抵通知（PAN）并确认锚地安排。",
+    w2Title: "极速通关与锚位衔接",
+    w2Desc: "紧密对接海事处船只航行监察中心（VTC）、引航及入境清关手续，确保船舶抵锚即进入作业。",
+    w3Title: "多线并行锚地作业",
+    w3Desc: "同步调度加油驳船、B&C 检验师、水驳、交通艇换班及物料备件上船，最大化压缩在港时长。",
+    w4Title: "准时离港与透明结算",
+    w4Desc: "无缝办妥出口清关，第一时间提交签署单据与检验报告，并附完整凭证呈报最终使费账单（FDA）。",
+    sec4Eye: "香港港口实务参考",
+    sec4Title: "我们常驻服务的香港核心锚地与码头",
+    sec4Sub: "香港是亚洲效率领先的远洋船加油与船务补给枢纽，以下为常规挂靠锚地速览。",
+    thCode: "代码",
+    thAnch: "锚地 / 区域",
+    thUse: "主要作业场景",
+    thVessel: "常见船型",
+    a1Name: "南丫南锚地（South Lamma）",
+    a1Use: "香港核心远洋加油、B&C 检验、淡水补给、物料上船及船员换班",
+    a1Ves: "散货船、杂货船、集装箱船",
+    a2Name: "南丫西南锚地（South West Lamma）",
+    a2Use: "深水吃水远洋船加油、船东事务及短停快速周转",
+    a2Ves: "巴拿马型 / 好望角型大型散货船",
+    a3Name: "南丫东南危险品锚地（SE Lamma DG）",
+    a3Use: "危险品船舶合规加油、检验及配套船务服务",
+    a3Ves: "化学品船、油轮、LPG / LNG 气体船",
+    a4Name: "盘山石及西面锚地（Pun Shan Shek / Western）",
+    a4Use: "备件与物料配送、船员换班、避风及候泊",
+    a4Ves: "杂货船、多用途船、近洋支线船",
+    a5Name: "葵青集装箱码头及青衣油库泊位",
+    a5Use: "保护代理（OPA）、船员换班、物料备件清关及滑油配送",
+    a5Ves: "集装箱班轮、油化码头靠泊船",
+    pn1Title: "⏱️ 24 小时前强制预抵申报（PAN）",
+    pn1Desc: "香港海事处规定远洋船进入香港水域前不少于 24 小时须提交预抵通知，全益团队提前精准代办。",
+    pn2Title: "⛽ 典型加油锚地周转 6–8 小时",
+    pn2Desc: "衔接顺畅的南丫锚地加油航次通常可在 6 至 8 小时内完工离港，无需排队等码头泊位。",
+    pn3Title: "📑 交通艇与备件清关无缝对接",
+    pn3Desc: "统筹港岛及九龙码头交通艇发班，把检验师、换班船员、急件备件与新鲜伙食一次准时送达船边。",
+    sec5Eye: "关于全益船务",
+    sec5Title: "值得托付的香港海事合作伙伴",
+    aboutP1: "<strong>全益船务服务有限公司（WIO SHIPPING SERVICE LIMITED）</strong>为香港注册本地船务代理，总部位于香港上环干诺道中诚兴商业大厦——立足香港核心航运商务枢纽。",
+    aboutP2: "公司名称 <strong>WIO</strong> 代表我们的服务理念：<strong>Whole-In-One-Stop Marine Solutions（全站式海事解决方案）</strong>。无论您的船舶来港加油、安排 B&C 检验、船员换班或紧急补给，我们都以单一责任窗口为您高效落地。",
+    aboutQuote: "“Whole-In-One-Stop Marine Solutions — 在每一次靠港中，实现成本最优、效率领先与长久信赖。”",
+    aboutBtn: "即时联系香港调度团队 →",
+    sec6Eye: "7×24 服务与询价",
+    sec6Title: "索取港口使费估算（PDA）或业务咨询",
+    sec6Sub: "填写船舶预计抵港信息与所需服务，或直接通过电话、WhatsApp 及电邮联系我们的香港董事。",
+    cTitle: "直连香港运营中心",
+    cLead: "WIO SHIPPING SERVICE LIMITED · 全益船务服务有限公司",
+    cDirectorLbl: "董事（Director）",
+    cHkTelLbl: "香港 7×24 电话 & WhatsApp",
+    cCnTelLbl: "中国内地手机",
+    cEmailLbl: "业务邮箱",
+    cAddrLbl: "香港办公地址",
+    cAddrVal: "香港上环干诺道中 133 号诚兴商业大厦 16 楼 A 室",
+    btnCopyEmail: "📋 复制邮箱",
+    fTitle: "在线 PDA / 船务服务询价单",
+    fSub: "填写基本船舶与预抵信息，我们将在 2 小时内回复清晰透明的使费预算。",
+    lblVessel: "船名（Vessel Name）*",
+    lblImo: "IMO 编号 / 船型",
+    lblEta: "预计抵港日期（ETA）",
+    lblYourEmail: "贵司联系邮箱 *",
+    lblServices: "所需服务项目",
+    chk1: "船舶代理",
+    chk2: "B&C 检验",
+    chk3: "加油协调",
+    chk4: "物料与备件",
+    chk5: "淡水补给",
+    chk6: "船员换班",
+    chk7: "海事咨询",
+    lblRemarks: "靠港详情 / 备注说明",
+    btnSubmit: "发送询价至 Gordon@wioshipping.com →",
+    footDesc: "香港全站式海事解决方案。香港注册本地船务代理，7×24 服务全球船东、租家及船舶管理公司。",
+    footLinks: "快速导航",
+    footContact: "香港总部",
+    footTag: "Whole-In-One-Stop Marine Solutions · 香港"
+  }
+};
+
+let currentLang = 'en';
+
+function setLang(lang) {
+  currentLang = lang;
+  document.documentElement.lang = lang === 'en' ? 'en' : (lang === 'tc' ? 'zh-Hant-HK' : 'zh-Hans');
+  const dict = I18N[lang] || I18N.en;
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if (dict[key] !== undefined) {
+      el.innerHTML = dict[key];
+    }
+  });
+  ['en', 'tc', 'sc'].forEach(l => {
+    const btn = document.getElementById('btn' + l.charAt(0).toUpperCase() + l.slice(1));
+    if (btn) btn.className = l === lang ? 'lang-btn active' : 'lang-btn';
+  });
+  try { localStorage.setItem('wio_lang', lang); } catch (e) {}
+}
+
+function toggleMobileNav() {
+  document.getElementById('navLinks').classList.toggle('open');
+}
+function closeMobileNav() {
+  document.getElementById('navLinks').classList.remove('open');
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.style.display = 'block';
+  clearTimeout(window._toastTimer);
+  window._toastTimer = setTimeout(() => { t.style.display = 'none'; }, 4200);
+}
+
+function copyEmail() {
+  const email = 'Gordon@wioshipping.com';
+  if (navigator.clipboard) {
+    navigator.clipboard.writeText(email).then(() => {
+      showToast(currentLang === 'en' ? 'Copied: Gordon@wioshipping.com' : '已复制邮箱：Gordon@wioshipping.com');
+    });
+  } else {
+    showToast(email);
+  }
+}
+
+function preselectService(serviceName) {
+  document.querySelectorAll('#serviceCheckboxes input[type="checkbox"]').forEach(cb => {
+    if (cb.value === serviceName) cb.checked = true;
+  });
+}
+
+function handleInquirySubmit(e) {
+  e.preventDefault();
+  const vessel = document.getElementById('fVessel').value.trim();
+  const imo = document.getElementById('fImo').value.trim();
+  const eta = document.getElementById('fEta').value.trim();
+  const email = document.getElementById('fEmail').value.trim();
+  const remarks = document.getElementById('fRemarks').value.trim();
+  const services = Array.from(document.querySelectorAll('#serviceCheckboxes input:checked')).map(c => c.value);
+
+  const subject = encodeURIComponent(`[WIO Website Inquiry] ${vessel} - ${services.join(', ') || 'Port Agency'}`);
+  const body = encodeURIComponent(
+    `Dear WIO Shipping Operations Desk,\n\n` +
+    `Vessel Name: ${vessel}\n` +
+    `IMO / Type: ${imo || 'N/A'}\n` +
+    `Expected ETA (HK): ${eta || 'TBA'}\n` +
+    `Services Required: ${services.join(', ') || 'Ship Agency'}\n` +
+    `Client Contact Email: ${email}\n\n` +
+    `Remarks:\n${remarks || 'Please provide your Proforma Disbursement Account (PDA) and operational advice.'}\n\n` +
+    `Best regards`
+  );
+
+  showToast(
+    currentLang === 'en'
+      ? 'Opening email draft to Gordon@wioshipping.com (Demo mode — live site can send directly without email client).'
+      : '已生成标准询价邮件发往 Gordon@wioshipping.com（正式上线可配置免邮件客户端直发）。'
+  );
+  window.location.href = `mailto:Gordon@wioshipping.com?subject=${subject}&body=${body}`;
+}
+
+window.addEventListener('DOMContentLoaded', () => {
+  try {
+    const saved = localStorage.getItem('wio_lang');
+    if (saved && I18N[saved]) setLang(saved);
+  } catch (e) {}
+});
+</script>
+</body>
+</html>
